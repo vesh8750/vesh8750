@@ -10,7 +10,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-vesh8750.github.io-58A6FF?style=for-the-badge\&logo=github\&logoColor=white)](https://vesh8750.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vesh8750.github.io-58A6FF?style=for-the-badge\&logo=github\&logoColor=white)](#)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/vesh8750)
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge\&logo=twitter\&logoColor=white)](#)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:vesh8750@gmail.com)
@@ -158,7 +158,7 @@ const vesh: Developer = {
 
 <br>
 
-* 🌐 **Portfolio Site** — Interactive 3D portfolio with WebGL shaders built using React & Three.js → https://vesh8750.github.io
+* 🌐 **Portfolio Site** — Interactive 3D portfolio with WebGL shaders built using React & Three.js
 * 🤖 **AI-Powered App** — Production web app with streaming LLM responses over WebSockets
 * ⚡ **Real-Time Dashboard** — Event-driven data pipeline with sub-100ms UI updates
 * 🎨 **3D Configurator** — Interactive product visualizer using Three.js & custom GLSL shaders
